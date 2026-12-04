@@ -1,44 +1,44 @@
 OK   orig_500: £79 from 64 listings
        £ 59.99  Sony PlayStation 4 PS4 500GB Black Home Console Only PAL CUH-1003A Tested 
-       £ 79.95   Playstation 4. PS4 500gb in Jet Black (CUH-1116A). Tested, working.
+       £ 78.70  Sony Playstation 4 PS4 White Console 500GB - CONSOLE ONLY (NO CONTROLLER)
        £109.99  Sony PlayStation 4 PS4 500GB Console - Black - Red Dead Redemption II
-OK   orig_1tb: £105 from 26 listings
+OK   orig_1tb: £102 from 26 listings
        £ 70.00  Sony PS4 1TB Playstation 4 Firmware 9.04 CUH-1216B **CONSOLE ONLY** #2
-       £104.70  Sony PlayStation 4 (PS4) - 1TB storage - Jet Black Console, Controller & wires
+       £104.70  Sony PS4 Console Only 1 TB - Fw Version 10.01  - Tested & Working - 1 Terrabyte
        £146.29  Sony PlayStation 4 1TB Console, 1 Controller Call Of Duty Black Ops III Boxed
-OK   slim_500: £100 from 108 listings
-       £ 74.99  Sony PlayStation 4 Slim PS4 Console Only Black Tested and Reset 500GB CUH-2016A
-       £ 99.99  Sony Playstation 4 PS4 Slim Console 500GB Firmware 9.50 Tested & Working
-       £165.00  Sony PlayStation 4 PS4 Slim 500GB Console With Call of Duty & More FREE 24 Post
-OK   slim_1tb: £153 from 66 listings
+OK   slim_500: £100 from 110 listings
+       £ 74.96  Sony PlayStation 4 PS4 Slim CUH-2216A 500GB Black Console Only - With Cables
+       £ 99.99  Sony PS4 Slim 500GB Console Only - Firmware 8.03 – Low Firmware
+       £150.00  Sony PlayStation 4 Slim 500gb Console -black Boxed
+OK   slim_1tb: £151 from 64 listings
        £ 82.86  Sony PlayStation 4 Slim 1TB Black Console DualShock 4 Controller Not Original
-       £155.66  Sony PlayStation 4 Slim 1 TB Black Console
-       £247.19  Sony PlayStation 4 Slim (PS4 Slim) - 1TB - Black Gaming Console - Excellent
-OK   pro_1tb: £157 from 69 listings
-       £114.95  Sony PlayStation 4 Pro 1TB - Black - Fully Tested - Console Only - 13.52
-       £156.70  Sony PS4 PRO 1TB Console - Black
-       £250.00  Sony PS4 Pro Glacier White 1TB Console Boxed CUH-7200B Japanese NTSC-J (+EXTRAS)
-OK   hdd_500: £18 from 150 listings
-       £  8.82  Seagate Momentus Thin 500GB 2.5" SATA Laptop Hard Drive ST500LT012 5400rpm 7mm
-       £ 17.75  Acer Aspire 5735 Laptop 500GB GB 2.5 inch SATA  Hard Disk Drive HDD USED
+       £151.12  Sony PlayStation 4 Slim 1TB 4K UHD PAL Console CUH-7216A + Riders Republic
+       £239.90  Sony PlayStation 4 Slim 1 TB Black Console
+OK   pro_1tb: £157 from 66 listings
+       £109.90  Sony PlayStation 4 Pro 1TB Jet Black Console & cables
+       £156.70  ps4 pro 1tb console
+       £250.00  Playstation 4 PRO console 1TB SPIDERMAN BUNLDE BOXED PS4
+OK   hdd_500: £16 from 152 listings
+       £  8.72  Seagate - 500GB - 2.5" Internal Thin Hard Drive for Laptop  (ST500LM021)
+       £ 15.99  Mixed Brand 500GB 2.5" Laptop Hard Drive SATA HDD w/ UEFI - WINDOWS 10 LOADED
        £ 38.11  Toshiba MQ01ACF050 500GB 7200RPM 2.5" 7mm SATA Laptop Hard Drive - NEW
-OK   hdd_1tb: £35 from 117 listings
-       £ 19.53  Western Digital 1TB WD10JPVX 5400RPM SATA 2.5" Laptop Internal Hard Disk Drive
-       £ 34.83  Toshiba 1TB Hard Disk Drive 2.5" SATA Laptop HDD Windows 10 UEFI x64
+OK   hdd_1tb: £36 from 117 listings
+       £ 19.99  Samsung Spinpoint ST1000LM024 1TB 2.5" Sata Hard Drive 90-99% Health
+       £ 35.67  Seagate 1TB 2.5inch 5400rpm SATA II Hard Disk Drive NEW ZERO DAYS ZERO HOURS
        £ 62.94  Western Digital Blue 1TB SATA 2.5" Laptop Hard drive HDD 5400 RPM.
-OK   psu_orig: £32 from 40 listings
+OK   psu_orig: £32 from 42 listings
        £ 13.42  Bell System 13.8V 4A PS4 Power Supply Unit
-       £ 32.93  ADP‑240CR PSU Power Supply For Sony PlayStation 4 PS4 CUH‑11xx
+       £ 31.95  PlayStation 4 PS4 Replacement Power Supply Unit 5 Pin PSU CUH-1000 / ADP-240AR
        £ 49.92  ¸ADP‑240AR 5Pin Unit Power Supply Source Replacement For PlayStation4 Gam New
-OK   psu_slim: £40 from 15 listings
+OK   psu_slim: £40 from 17 listings
        £ 26.69  Sony PlayStation 4 Slim ADP-160ER Power Supply Unit
        £ 40.04  Power Supply Unit For Sony PS4 Slim PlayStation 4 N15-160P1A Replacement PSU UK
        £ 54.09  For Sony Playstation PS4 Slim Replacement Power Supply Unit PSU N15 (160P1A)
 OK   psu_pro: £43 from 10 listings
-       £ 26.52  For PS4 Pro Power Supply ADP-300CR CUH-7015B, For PS4 Pro
+       £ 39.94  New Sony PlayStation 4 PS4 Pro Power Supply ADP-300CR CUH-7015B
        £ 43.16  ps4 Pro 1TB Genuine Power supply - Used but test and working perfectly.
        £ 53.81  Replacement Power Supply Unit For PS4 Pro ADP-300ER CUH-7116 7115 N15-300P1A, Fo
-OK   fan_orig: £14 from 21 listings
+OK   fan_orig: £14 from 22 listings
        £  7.00  Internal Cooling Fan for Sony PlayStation 4 PS4 Console Replacement CUH-1200
        £ 13.95  CPU Cooling Fan Parts For Sony Playstation 4 Internal PS 4 GPU Cooler Case PS4
        £ 21.99  Internal Cooling Fan For Sony PS4 PlayStation 4 Console Replacement CUH-1200 OEM
@@ -50,29 +50,29 @@ OK   fan_pro: £11 from 21 listings
        £ 10.10  Sony Playstation 4 PS4 Pro Cuh-7000BP01 CUH-7215B Series Internal Cooling Fan
        £ 10.79  PS4 pro Original Internal Cooling Fan for CUH-71xx Genuine Sony PlayStation 4
        £ 27.31  Original Inner Cooling Fan CUH-7000 7XXX for PS4 Pro, For PS4 Pro
-OK   thermal_paste: £7 from 117 listings
-       £  2.89  ARCTIC MX-4 4g Thermal Paste Compound CPU GPU Heatsink Cooling NEW Box Sealed UK
-       £  6.74  Arctic Cooling MX-4 4g Thermal Compound Tube Artic Paste No Silver 2026 Edition
+OK   thermal_paste: £7 from 112 listings
+       £  2.76  ARCTIC MX-4 4g Thermal Paste Compound CPU GPU Heatsink Cooling NEW Box Sealed UK
+       £  6.75  ARCTIC MX-4 4g Thermal Paste Compound CPU GPU Heatsink Cooling NEW Box Sealed UK
        £ 15.99  ARCTIC MX-4 (4 g) - Premium Performance Thermal Paste for all processors (CPU
-OK   drive_orig: £29 from 12 listings
+OK   drive_orig: £26 from 13 listings
        £ 12.59  For Sony PlayStation PS4 Replacement KES-860AAA Blu-ray Disk Drive Reader
-       £ 32.99  Sony PlayStation 4 PS4 - Blu-ray Disc Drive for CUH12**A & CUH-12**B
+       £ 25.50  Laser Lens Module For Sony PS4 PlayStation 4 KEM-490A Replacement Blu Ray Drive
        £ 49.95  PlayStation 4 PS4 Blu-Ray Laser Disk Drive & Mainboard BDP-010 / KES-860
-OK   drive_slim: £32 from 9 listings
-       £ 29.64  Slim PS4 Console Disc Drive Assembly Mechanism Replacement Part
-       £ 31.89  Replacement Blu-Ray DVD Player Disk Drive ORIGINAL OEM SONY PS4 SLIM CUH-20XX
-       £ 51.27  KEM-496AAA Blu-ray Disc Drive Replacement for PS4 Slim
+OK   drive_slim: £31 from 10 listings
+       £ 24.99  Sony PS4 Slim Blu-ray Disc Drive - Genuine Pull Part
+       £ 31.89  For PS4 Slim CUH-21xx Complete Blu-ray Disc Drive Assembly Replacement Part
+       £ 42.99  OEM PS4 Slim Blu-ray Drive KEM-490AAA KES-490A CUH-2016B Laser Deck Working
 KEEP drive_pro: only 4 usable listings for 'ps4 pro blu ray drive' (staying at £37)
-OK   controller: £24 from 77 listings
+OK   controller: £23 from 79 listings
        £ 13.06  SADES SK700 Wireless PS4 Controller Turbo Button Black/Blue for Console 1 Player
-       £ 23.76  Wireless PS4 controller excellent condition never been used
+       £ 22.99  AceGamer Wireless Controller for PS4 Slim Pro PC Gamepad Joystick Starry Sky
        £ 39.74  Black PlayStation PS4 DualShock 4 Wireless Controller Black | New Sealed Box
-OK   cables: £12 from 109 listings
-       £  1.84  PS4 PS5 PS3 Power Cable Figure of 8 C7 Mains Lead 1.5m Metre IEC Lead 5 AMP
+OK   cables: £11 from 107 listings
+       £  1.69  UK FIGURE 8 POWER CABLE C7 LEAD 2 PIN TV PS5 PS4 XBOX LAPTOP MAINS 1M–10M
        £  5.90  UK FIGURE 8 POWER CABLE C7 LEAD 2 PIN TV PS5 PS4 XBOX LAPTOP MAINS 1M–10M
-       £ 12.98  Figure 8 Mains Power Lead IEC C7 Cable PS5 PS4 PS3 XBOX ONE Radio SKY TV CD DVD
-       £  1.25  Short HDMI 2.0 Cable 4K 60Hz HDR Cable Lead 0.3M 0.6M 1M 1.5M For HDTV PC PS5
-       £  5.76  Braided HDMI 2.1 TV Cable Lead HDR 8K 60Hz 4K 120Hz 48Gbps eARC 0.5m/1m/2m/3m
+       £ 13.63  Keple 3M Figure 8 Power Lead - C7 2 Pin Mains Cable Compatible with PS5 PS4 Xbox
+       £  1.99  8K HDMI Cable 2.1 Gold Plated Ultra High Speed 48Gbps 8K 60Hz 4K 120Hz HDR eARC
+       £  5.26  White 1.5m HDMI Cable Lead 1080p 4k x 2k 4.92ft Gold Plated
        £ 14.99  Premium 4K HDMI Cables - All Lengths Available - 4K 60Hz Ready Gold Bulk Deals
 OK   shell_orig: £25 from 7 listings
        £  6.99  Genuine Sony PS4 Bottom Case Rubber Feet Pair Anti-Slip Pads CUH-1216A 1216B

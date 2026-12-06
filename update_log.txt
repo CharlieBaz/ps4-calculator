@@ -1,30 +1,30 @@
-OK   orig_500: £80 from 65 listings
+OK   orig_500: £80 from 70 listings
        £ 54.99  Sony Playstation 4 500gb No Controller w049000180408
-       £ 79.99  Sony PS4 Original 500GB CUH-1216A + Last of Us Remastered No Controller
-       £115.09  Sony PlayStation 4 PS4 Console 500GB CUH-1216A Firmware 13.52 Leads Control Pad
-OK   orig_1tb: £99 from 26 listings
-       £ 57.90  Sony PlayStation 4 PS4 1TB Home Console Black Wi-Fi, HDMI & USB-A Connectivity
-       £ 99.99  PlayStation 4 1TB Console
-       £146.29  Sony PlayStation 4 1TB Console, 1 Controller Call Of Duty Black Ops III Boxed
-OK   slim_500: £100 from 107 listings
-       £ 74.96  Sony PlayStation 4 PS4 Slim CUH-2216A 500GB Black Console Only - With Cables
-       £ 99.99  Sony PlayStation 4 Slim PS4 - Low firmware 11.52 - 500GB
-       £146.30  PlayStation 4 Slim 500GB White Console with White DualShock 4 Controller
-OK   slim_1tb: £151 from 63 listings
+       £ 79.99  Sony Playstation 4  PS4 500GB Console White 13043671
+       £125.50  Sony PlayStation 4 (PS4) - 500GB - Jet Black Console, Controller & Wires - Good
+OK   orig_1tb: £95 from 22 listings
+       £ 70.00  Sony PS4 1TB Playstation 4 Firmware 9.04 CUH-1216B **CONSOLE ONLY** #2
+       £ 95.00  Sony PlayStation 4 1TB Jet Black Console with Controller and Cables
+       £129.90  Sony Playstation 4 - 1TB - Black - 1 Controller
+OK   slim_500: £100 from 108 listings
+       £ 69.99  PS4 Slim 500gb Console Only - Fully Tested Working - Same Day Dispatch - VGC
+       £100.00  PS4 Slim SILVER 500GB Console - Sony PlayStation 4 - TESTED + RESET console only
+       £150.00  Sony PlayStation 4 Slim 500GB Console - Black
+OK   slim_1tb: £151 from 61 listings
        £ 82.86  Sony PlayStation 4 Slim 1TB Black Console DualShock 4 Controller Not Original
        £151.12  Sony PlayStation 4 Slim 1TB 4K UHD PAL Console CUH-7216A + Riders Republic
        £239.90  Sony PlayStation 4 Slim 1 TB Black Console
-OK   pro_1tb: £162 from 65 listings
-       £109.90  Sony PlayStation 4 Pro Black Console 1TB Just The Unit
-       £161.90  Sony Playstation 4 Pro - Ps4 on Low Firmware (6.72) Console with 1TB hard drive
-       £250.00  Playstation 4 PRO console 1TB SPIDERMAN BUNLDE BOXED PS4
+OK   pro_1tb: £167 from 68 listings
+       £119.99  Sony PS4 PRO 1TB Console - Black
+       £167.10  PS4 Pro 1TB Glacier White playstation 4 pro -VGC Condition - inc. accessories
+       £271.10  Sony PS4 PRO 1TB Black Console...
 OK   hdd_500: £17 from 150 listings
        £ 10.31  Seagate 500 Gb 2.5" SATA Laptop Hard Drive HDD ST500LM034 5400RPM Item S
        £ 17.69  WD Black 500GB 2.5" SATA Laptop Hard Drive 7200RPM WD5000LPLX HDD
        £ 38.11  Toshiba MQ01ACF050 500GB 7200RPM 2.5" 7mm SATA Laptop Hard Drive - NEW
-OK   hdd_1tb: £35 from 120 listings
-       £ 18.99  HGST 2.5" 1TB Hard Drive / HDD - HTS541010A9E680
-       £ 35.67  Seagate 1TB 2.5inch 5400rpm SATA II Hard Disk Drive NEW ZERO DAYS ZERO HOURS
+OK   hdd_1tb: £35 from 121 listings
+       £ 19.09  Hitachi Travelstar HGST HTS541010A9E680 1TB 2.5" Laptop Hard Drive SATA
+       £ 34.83  Toshiba 1TB Hard Disk Drive 2.5" SATA Laptop HDD Windows 11 Legacy x64
        £ 62.94  Western Digital Blue 1TB SATA 2.5" Laptop Hard drive HDD 5400 RPM.
 OK   psu_orig: £32 from 46 listings
        £ 13.42  Bell System 13.8V 4A PS4 Power Supply Unit
@@ -38,21 +38,21 @@ OK   psu_pro: £43 from 10 listings
        £ 39.94  New Sony PlayStation 4 PS4 Pro Power Supply ADP-300CR CUH-7015B
        £ 43.16  ps4 Pro 1TB Genuine Power supply - Used but test and working perfectly.
        £ 53.81  Replacement Power Supply Unit For PS4 Pro ADP-300ER CUH-7116 7115 N15-300P1A, Fo
-OK   fan_orig: £14 from 20 listings
+OK   fan_orig: £13 from 38 listings
        £  7.00  Internal Cooling Fan for Sony PlayStation 4 PS4 Console Replacement CUH-1200
-       £ 13.95  CPU Cooling Fan Parts For Sony Playstation 4 Internal PS 4 GPU Cooler Case PS4
-       £ 21.99  Internal Cooling Fan For Sony PS4 PlayStation 4 Console Replacement CUH-1200 OEM
-OK   fan_slim: £13 from 17 listings
+       £ 13.19  For PS4 Cooling Turbo Temperature Control Fan Cooler USB Efficient Control Cool
+       £ 21.99  Replacement Cooling Fan for Sony PS4 1000/1100 Series Built-In, No Tools Needed
+OK   fan_slim: £14 from 16 listings
        £  5.99  For Sony PlayStation4  PS4 slim Replacement Internal Cooling Fan - fast Dispatch
-       £ 13.49  Cooling Fan for PS4 Slim  CUH-2xxx
+       £ 14.18  Sony PlayStation 4 PS4 Slim - 23 Blade Internal Fan -Delta Electronics KSB0912HD
        £ 23.01  2X Sony PS4 Slim Internal Cooling Fan 23 Blade Nidec G85G12MS1AN Genuine OEM UK
 OK   fan_pro: £11 from 21 listings
        £ 10.10  Sony Playstation 4 PS4 Pro Cuh-7000BP01 CUH-7215B Series Internal Cooling Fan
        £ 10.79  PS4 pro Original Internal Cooling Fan for CUH-71xx Genuine Sony PlayStation 4
        £ 27.31  Original Inner Cooling Fan CUH-7000 7XXX for PS4 Pro, For PS4 Pro
-OK   thermal_paste: £7 from 112 listings
-       £  2.97  ARCTIC MX-4 Thermal Paste 4g CPU GPU Compound Heatsink Cooling Grease Box Sealed
-       £  6.74  Arctic Cooling MX-4 4g Thermal Compound Tube Artic Paste No Silver 2026 Edition
+OK   thermal_paste: £7 from 115 listings
+       £  2.99  ARCTIC MX-4 Thermal Paste 4g CPU GPU Compound Heatsink Cooling Grease Box Sealed
+       £  6.51  ARCTIC MX-4 4g Thermal Paste Heatsink Cooling Compound CPU GPU Sealed NEW Box
        £ 15.99  ARCTIC MX-4 (4 g) - Premium Performance Thermal Paste for all processors (CPU
 OK   drive_orig: £26 from 13 listings
        £ 12.59  For Sony PlayStation PS4 Replacement KES-860AAA Blu-ray Disk Drive Reader
@@ -63,17 +63,17 @@ OK   drive_slim: £31 from 10 listings
        £ 31.89  For PS4 Slim CUH-21xx Complete Blu-ray Disc Drive Assembly Replacement Part
        £ 42.99  OEM PS4 Slim Blu-ray Drive KEM-490AAA KES-490A CUH-2016B Laser Deck Working
 KEEP drive_pro: only 4 usable listings for 'ps4 pro blu ray drive' (staying at £37)
-OK   controller: £23 from 66 listings
-       £ 13.06  SADES SK700 Wireless PS4 Controller Turbo Button Black/Blue for Console 1 Player
-       £ 22.69  AceGamer Wireless Controller Compatible with PS4 Pro, PC - Lighting - Brand New
+OK   controller: £23 from 69 listings
+       £ 13.59  Gioteck VX4 Premium Wireless Controller Black for PS4/PC Bluetooth Headset Port
+       £ 22.99  AceGamer Wireless Controller for PS4 Slim Pro PC Gamepad Joystick Starry Sky
        £ 39.74  Black PlayStation PS4 DualShock 4 Wireless Controller Black | New Sealed Box
-OK   cables: £11 from 112 listings
-       £  1.99  Figure 8 Mains Power Lead IEC C7 Cable PS5 PS4 PS3 XBOX ONE Radio SKY TV CD DVD
-       £  5.49  Figure 8 Mains Power Lead IEC C7 Cable PS5 PS4 PS3 XBOX ONE Radio SKY TV CD DVD
+OK   cables: £11 from 106 listings
+       £  1.00  Figure 8 Mains Power Lead IEC C7 Cable PS5 PS4 PS3 XBOX ONE Radio SKY TV CD DVD
+       £  5.90  UK FIGURE 8 POWER CABLE C7 LEAD 2 PIN TV PS5 PS4 XBOX LAPTOP MAINS 1M–10M
        £ 12.98  Figure 8 Mains Power Lead IEC C7 Cable PS5 PS4 PS3 XBOX ONE Radio SKY TV CD DVD
-       £  1.00  HDMI Cable 2.2 Compatible Cable 16K 8K 4K HDMI For HDTV PS5 PS4 PC Extender Cord
-       £  5.76  Braided HDMI 2.1 TV Cable Lead HDR 8K 60Hz 4K 120Hz 48Gbps eARC 0.5m/1m/2m/3m
-       £ 14.24  HDMI 2.1 Cable 8K 60Hz 4K 120Hz 48Gbps Lead eARC HDR PS5 Pro Xbox Series X PC TV
+       £  2.08  LOWMAX High Speed HDMI Cable 1m Black HDMI Standard Male to Male
+       £  5.26  White 1.5m HDMI Cable Lead 1080p 4k x 2k 4.92ft Gold Plated
+       £ 13.99  OEM 1.5M OFFICIAL Sony PlayStation 5 PS5 HDMI 2.1 Genuine Original Cable Cord 8K
 OK   shell_orig: £16 from 10 listings
        £  6.99  Genuine Sony PS4 Bottom Case Rubber Feet Pair Anti-Slip Pads CUH-1216A 1216B
        £ 16.97  Genuine Sony PS4 Right Hand Side Top Shell Casing Cover CUH-1216A CUH-1216B

@@ -4,46 +4,46 @@
   "consoles": {
     "orig_500": {
       "label": "Original 500GB",
-      "price": 84,
-      "listings": 71,
+      "price": 80,
+      "listings": 72,
       "updated": "2026-12-16"
     },
     "orig_1tb": {
       "label": "Original 1TB",
       "price": 105,
-      "listings": 20,
+      "listings": 21,
       "updated": "2026-12-16"
     },
     "slim_500": {
       "label": "Slim 500GB",
       "price": 105,
-      "listings": 100,
+      "listings": 98,
       "updated": "2026-12-16"
     },
     "slim_1tb": {
       "label": "Slim 1TB",
       "price": 156,
-      "listings": 56,
+      "listings": 57,
       "updated": "2026-12-16"
     },
     "pro_1tb": {
       "label": "Pro 1TB",
       "price": 157,
-      "listings": 69,
+      "listings": 71,
       "updated": "2026-12-16"
     }
   },
   "parts": {
     "hdd_500": {
       "label": "2.5\" 500GB hard drive",
-      "price": 17,
-      "listings": 148,
+      "price": 18,
+      "listings": 149,
       "updated": "2026-12-16"
     },
     "hdd_1tb": {
       "label": "2.5\" 1TB hard drive",
-      "price": 39,
-      "listings": 119,
+      "price": 38,
+      "listings": 122,
       "updated": "2026-12-16"
     },
     "firmware": {
@@ -55,7 +55,7 @@
     "psu_orig": {
       "label": "Power supply (Original)",
       "price": 32,
-      "listings": 38,
+      "listings": 37,
       "updated": "2026-12-16"
     },
     "psu_slim": {
@@ -72,8 +72,8 @@
     },
     "fan_orig": {
       "label": "Fan (Original)",
-      "price": 13,
-      "listings": 39,
+      "price": 15,
+      "listings": 20,
       "updated": "2026-12-16"
     },
     "fan_slim": {
@@ -91,7 +91,7 @@
     "thermal_paste": {
       "label": "Thermal paste",
       "price": 6,
-      "listings": 110,
+      "listings": 112,
       "updated": "2026-12-16"
     },
     "drive_orig": {
@@ -103,7 +103,7 @@
     "drive_slim": {
       "label": "Disc drive mechanism (Slim)",
       "price": 32,
-      "listings": 10,
+      "listings": 9,
       "updated": "2026-12-16"
     },
     "drive_pro": {
@@ -115,13 +115,13 @@
     "controller": {
       "label": "Third-party controller",
       "price": 22,
-      "listings": 80,
+      "listings": 73,
       "updated": "2026-12-16"
     },
     "cables": {
       "label": "Power + HDMI cables",
       "price": 12,
-      "listings": 103,
+      "listings": 107,
       "updated": "2026-12-16"
     },
     "shell_orig": {

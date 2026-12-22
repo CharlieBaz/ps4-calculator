@@ -1,50 +1,50 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "source": "eBay UK Browse API (median asking prices)",
   "consoles": {
     "orig_500": {
       "label": "Original 500GB",
-      "price": 83,
-      "listings": 76,
-      "updated": "2026-12-21"
+      "price": 80,
+      "listings": 67,
+      "updated": "2026-12-22"
     },
     "orig_1tb": {
       "label": "Original 1TB",
       "price": 120,
-      "listings": 25,
-      "updated": "2026-12-21"
+      "listings": 26,
+      "updated": "2026-12-22"
     },
     "slim_500": {
       "label": "Slim 500GB",
       "price": 105,
-      "listings": 96,
-      "updated": "2026-12-21"
+      "listings": 95,
+      "updated": "2026-12-22"
     },
     "slim_1tb": {
       "label": "Slim 1TB",
-      "price": 156,
+      "price": 153,
       "listings": 58,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "pro_1tb": {
       "label": "Pro 1TB",
-      "price": 160,
-      "listings": 70,
-      "updated": "2026-12-21"
+      "price": 161,
+      "listings": 67,
+      "updated": "2026-12-22"
     }
   },
   "parts": {
     "hdd_500": {
       "label": "2.5\" 500GB hard drive",
       "price": 16,
-      "listings": 158,
-      "updated": "2026-12-21"
+      "listings": 160,
+      "updated": "2026-12-22"
     },
     "hdd_1tb": {
       "label": "2.5\" 1TB hard drive",
       "price": 35,
-      "listings": 119,
-      "updated": "2026-12-21"
+      "listings": 118,
+      "updated": "2026-12-22"
     },
     "firmware": {
       "label": "Firmware reinstall (free download)",
@@ -56,55 +56,55 @@
       "label": "Power supply (Original)",
       "price": 34,
       "listings": 40,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "psu_slim": {
       "label": "Power supply (Slim)",
       "price": 42,
       "listings": 16,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "psu_pro": {
       "label": "Power supply (Pro)",
       "price": 43,
       "listings": 10,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "fan_orig": {
       "label": "Fan (Original)",
-      "price": 16,
-      "listings": 19,
-      "updated": "2026-12-21"
+      "price": 13,
+      "listings": 37,
+      "updated": "2026-12-22"
     },
     "fan_slim": {
       "label": "Fan (Slim)",
       "price": 14,
       "listings": 15,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "fan_pro": {
       "label": "Fan (Pro)",
       "price": 11,
       "listings": 20,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "thermal_paste": {
       "label": "Thermal paste",
       "price": 6,
-      "listings": 113,
-      "updated": "2026-12-21"
+      "listings": 108,
+      "updated": "2026-12-22"
     },
     "drive_orig": {
       "label": "Disc drive mechanism (Original)",
       "price": 37,
       "listings": 13,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "drive_slim": {
       "label": "Disc drive mechanism (Slim)",
       "price": 34,
       "listings": 7,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "drive_pro": {
       "label": "Disc drive mechanism (Pro)",
@@ -114,21 +114,21 @@
     },
     "controller": {
       "label": "Third-party controller",
-      "price": 21,
-      "listings": 74,
-      "updated": "2026-12-21"
+      "price": 22,
+      "listings": 70,
+      "updated": "2026-12-22"
     },
     "cables": {
       "label": "Power + HDMI cables",
       "price": 12,
-      "listings": 91,
-      "updated": "2026-12-21"
+      "listings": 97,
+      "updated": "2026-12-22"
     },
     "shell_orig": {
       "label": "Shell (Original)",
       "price": 17,
       "listings": 7,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     "shell_slim": {
       "label": "Shell (Slim)",

@@ -1,50 +1,50 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "source": "eBay UK Browse API (median asking prices)",
   "consoles": {
     "orig_500": {
       "label": "Original 500GB",
       "price": 80,
-      "listings": 71,
-      "updated": "2026-12-23"
+      "listings": 64,
+      "updated": "2026-12-24"
     },
     "orig_1tb": {
       "label": "Original 1TB",
-      "price": 118,
-      "listings": 26,
-      "updated": "2026-12-23"
+      "price": 115,
+      "listings": 25,
+      "updated": "2026-12-24"
     },
     "slim_500": {
       "label": "Slim 500GB",
-      "price": 107,
-      "listings": 93,
-      "updated": "2026-12-23"
+      "price": 106,
+      "listings": 94,
+      "updated": "2026-12-24"
     },
     "slim_1tb": {
       "label": "Slim 1TB",
-      "price": 151,
-      "listings": 59,
-      "updated": "2026-12-23"
+      "price": 156,
+      "listings": 57,
+      "updated": "2026-12-24"
     },
     "pro_1tb": {
       "label": "Pro 1TB",
-      "price": 162,
-      "listings": 69,
-      "updated": "2026-12-23"
+      "price": 161,
+      "listings": 70,
+      "updated": "2026-12-24"
     }
   },
   "parts": {
     "hdd_500": {
       "label": "2.5\" 500GB hard drive",
-      "price": 16,
-      "listings": 160,
-      "updated": "2026-12-23"
+      "price": 15,
+      "listings": 139,
+      "updated": "2026-12-24"
     },
     "hdd_1tb": {
       "label": "2.5\" 1TB hard drive",
       "price": 35,
-      "listings": 117,
-      "updated": "2026-12-23"
+      "listings": 113,
+      "updated": "2026-12-24"
     },
     "firmware": {
       "label": "Firmware reinstall (free download)",
@@ -54,57 +54,57 @@
     },
     "psu_orig": {
       "label": "Power supply (Original)",
-      "price": 34,
-      "listings": 40,
-      "updated": "2026-12-23"
+      "price": 35,
+      "listings": 37,
+      "updated": "2026-12-24"
     },
     "psu_slim": {
       "label": "Power supply (Slim)",
-      "price": 42,
-      "listings": 16,
-      "updated": "2026-12-23"
+      "price": 44,
+      "listings": 14,
+      "updated": "2026-12-24"
     },
     "psu_pro": {
       "label": "Power supply (Pro)",
-      "price": 43,
-      "listings": 10,
-      "updated": "2026-12-23"
+      "price": 41,
+      "listings": 6,
+      "updated": "2026-12-24"
     },
     "fan_orig": {
       "label": "Fan (Original)",
       "price": 13,
-      "listings": 38,
-      "updated": "2026-12-23"
+      "listings": 35,
+      "updated": "2026-12-24"
     },
     "fan_slim": {
       "label": "Fan (Slim)",
       "price": 14,
       "listings": 15,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     "fan_pro": {
       "label": "Fan (Pro)",
       "price": 11,
-      "listings": 20,
-      "updated": "2026-12-23"
+      "listings": 18,
+      "updated": "2026-12-24"
     },
     "thermal_paste": {
       "label": "Thermal paste",
       "price": 6,
-      "listings": 116,
-      "updated": "2026-12-23"
+      "listings": 117,
+      "updated": "2026-12-24"
     },
     "drive_orig": {
       "label": "Disc drive mechanism (Original)",
       "price": 37,
-      "listings": 12,
-      "updated": "2026-12-23"
+      "listings": 11,
+      "updated": "2026-12-24"
     },
     "drive_slim": {
       "label": "Disc drive mechanism (Slim)",
       "price": 34,
       "listings": 7,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     "drive_pro": {
       "label": "Disc drive mechanism (Pro)",
@@ -114,21 +114,21 @@
     },
     "controller": {
       "label": "Third-party controller",
-      "price": 22,
-      "listings": 64,
-      "updated": "2026-12-23"
+      "price": 21,
+      "listings": 67,
+      "updated": "2026-12-24"
     },
     "cables": {
       "label": "Power + HDMI cables",
       "price": 12,
-      "listings": 98,
-      "updated": "2026-12-23"
+      "listings": 109,
+      "updated": "2026-12-24"
     },
     "shell_orig": {
       "label": "Shell (Original)",
       "price": 17,
       "listings": 7,
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     "shell_slim": {
       "label": "Shell (Slim)",
